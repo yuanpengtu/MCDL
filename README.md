@@ -2,12 +2,16 @@
 
 
 <p align="center">
-    <a href="https://arxiv.org/pdf/2401.13325v1"><img src="https://img.shields.io/badge/-Arxiv%202024-68488b"></a>
+    <a href="https://arxiv.org/abs/2401.13325"><img src="https://img.shields.io/badge/arXiv-2401.13325-b31b1b"></a>
+    <img src="https://img.shields.io/badge/IJCV-2026-1f6f43" alt="IJCV 2026">
   <a href="https://github.com/CVMI-Lab/SlotCon/blob/master/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
 </p>
 <p align="center">
 	Memory Consistency Guided Divide-and-Conquer Learning for Generalized Category Discovery<br>
 </p>
+
+## Updates
+* [2026.1] 🔥 MCDL is accepted by the **International Journal of Computer Vision (IJCV)**.
 
 ![teaser](assets/2.png)
 ![teaser](assets/1.png)
@@ -52,11 +56,11 @@ bash scripts/run_${DATASET_NAME}.sh
 If you find this repo useful for your research, please consider citing our paper:
 
 ```
-@misc{tu2024memoryconsistencyguideddivideandconquer,
-      title={Memory Consistency Guided Divide-and-Conquer Learning for Generalized Category Discovery}, 
+@article{tu2026mcdl,
+      title={Memory Consistency Guided Divide-and-Conquer Learning for Generalized Category Discovery},
       author={Yuanpeng Tu and Zhun Zhong and Yuxi Li and Hengshuang Zhao},
-      year={2024},
-      eprint={2401.13325},
+      journal={International Journal of Computer Vision},
+      year={2026}
 }
 ```
 
